@@ -179,7 +179,7 @@ const ORGS=[
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/empleo/mejora-de-la-empleabilidad','Mejora de la empleabilidad, de Bilbao Ekintza.']},
   {t:'Intermediación laboral',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:OFICIAL+' (bilbaoekintza.eus)',
    a:'Es sobre todo un servicio para empresas. Si estás en paro, la página indica escribir por su formulario de contacto, en el área «Empleo y talento».',
-   d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/empleo/intermediacion-laboral','Intermediación laboral: Bilbao Ekintza es agencia de colocación colaboradora de Lanbide.']},
+   d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/empleo','Intermediación laboral: Bilbao Ekintza es agencia de colocación colaboradora de Lanbide.']},
   {t:'Quiero emprender',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: Enlace del menú oficial de bilbaoekintza.eus, abierto por el responsable de la web el 23 nov 2026',
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/emprende','Apartado «Emprende» de Bilbao Ekintza.']},
   {t:'Ver ayudas y convocatorias',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:OFICIAL+' (bilbaoekintza.eus)',
