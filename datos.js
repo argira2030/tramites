@@ -77,7 +77,7 @@ const ORGS=[
 {n:'Ayuntamiento de Basauri',s:'Avisos, quejas y sugerencias',am:'mun',ic:'🏙️',
  nota:'Estas fichas son solo para gestiones del Ayuntamiento de Basauri. No se extrapolan a otros municipios.',
  tr:[
-  {id:'avisos-basauri',ik:'m=Basauri&c=País Vasco&d=a',t:'Avisos, quejas y sugerencias',w:'Ver cómo comunicarlo',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Páginas oficiales abiertas el 13 nov 2026.',
+  {id:'avisos-basauri',ik:'m=Basauri&c=País Vasco&d=a',t:'Avisos, quejas y sugerencias',w:'Ver cómo comunicarlo',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: Páginas oficiales abiertas el 13 nov 2026.',
    d:['sede.basauri.eus','https://sede.basauri.eus/es/avisos-quejas-y-sugerencias','Avisos, quejas y sugerencias del Ayuntamiento de Basauri.'],
    links:[['Página del Servicio de Atención Ciudadana (SAC)','https://www.basauri.eus/es/area-de-competencia-departamentos/servicio-atencion-ciudadana-sac']],
    fc:{sirve:['Según el SAC, sirve para comunicar averías o desperfectos en la vía pública y para presentar quejas, sugerencias y preguntas al Ayuntamiento. La sede lo presenta como servicio multicanal.','Páginas del SAC y de la sede electrónica de Basauri.'],
@@ -182,7 +182,7 @@ const ORGS=[
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/empleo','Intermediación laboral: Bilbao Ekintza es agencia de colocación colaboradora de Lanbide.']},
   {t:'Quiero emprender',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: Enlace del menú oficial de bilbaoekintza.eus, abierto por el responsable de la web el 23 nov 2026',
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/emprende','Apartado «Emprende» de Bilbao Ekintza.']},
-  {t:'Ver ayudas y convocatorias',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:OFICIAL+' (bilbaoekintza.eus)',
+  {t:'Ver ayudas y convocatorias',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: '+OFICIAL+' (bilbaoekintza.eus)',
    a:'La lista cambia con cada convocatoria: mira las fechas dentro de cada ayuda.',
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/ayudas-y-convocatorias','Apartado «Ayudas» de Bilbao Ekintza.']},
   {t:'Empleo público',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:OFICIAL+' (bilbaoekintza.eus)',
