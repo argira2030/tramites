@@ -169,7 +169,7 @@ const ORGS=[
  tr:[
   {id:'avisos-sestao',ik:'m=Sestao&c=País Vasco&d=a',t:'Buzón de sugerencias',w:'Ver el trámite',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:'revisado',fecha:'2026-11-13',quien:'responsable de la web',orig:'f'}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: Página oficial abierta y contrastada por el responsable de la web el 13 nov 2026 (sestao.eus, Buzón de sugerencias).',
    a:'Sirve para sugerencias, quejas y peticiones parecidas. No sirve para iniciar un expediente (usa «Trámites»), avisar de una avería (usa «Kalezaindu»), enviar un currículum ni pedir información pública (procedimiento «Derecho de acceso a la información pública», en «Trámites»). Si lo usas para otra cosa, el Ayuntamiento no lo tramita y borra el mensaje. Contacto que indica la página: teléfono 94 472 90 00 o incidencias@sestao.net.',
-   d:['sestao.eus','https://www.sestao.eus/es-ES/Ayuntamiento/Buzon/Paginas/default.aspx','Buzón de sugerencias del Ayuntamiento de Sestao.']}
+   d:['sestao.eus','https://www.sestao.eus/es-ES/Ayuntamiento/informacion-institucional/Buzon/Paginas/default.aspx','Buzón de sugerencias del Ayuntamiento de Sestao.']}
  ]},
 {n:'Bilbao Ekintza',s:'antes Lan Ekintza',am:'mun',ic:'🏢',
  nota:'Lan Ekintza Bilbao se integró en Bilbao Ekintza en 2011 (BORME). Las webs son de bilbaoekintza.eus.',
