@@ -174,7 +174,7 @@ const ORGS=[
 {n:'Bilbao Ekintza',s:'antes Lan Ekintza',am:'mun',ic:'🏢',
  nota:'Lan Ekintza Bilbao se integró en Bilbao Ekintza en 2011 (BORME). Las webs son de bilbaoekintza.eus.',
  tr:[
-  {t:'Buscar trabajo',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:OFICIAL+' (bilbaoekintza.eus)',
+  {t:'Buscar trabajo',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: '+OFICIAL+' (bilbaoekintza.eus)',
    a:'La página trata de planes de empleo; la selección va por Lanbide. En el menú del sitio también hay «Intermediación laboral».',
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/empleo/mejora-de-la-empleabilidad','Mejora de la empleabilidad, de Bilbao Ekintza.']},
   {t:'Intermediación laboral',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:OFICIAL+' (bilbaoekintza.eus)',
