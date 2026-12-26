@@ -185,7 +185,7 @@ const ORGS=[
   {t:'Ver ayudas y convocatorias',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: '+OFICIAL+' (bilbaoekintza.eus)',
    a:'La lista cambia con cada convocatoria: mira las fechas dentro de cada ayuda.',
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/ayudas-y-convocatorias','Apartado «Ayudas» de Bilbao Ekintza.']},
-  {t:'Empleo público',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:OFICIAL+' (bilbaoekintza.eus)',
+  {t:'Empleo público',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: '+OFICIAL+' (bilbaoekintza.eus)',
    a:'Desde esa página se entra a la plataforma de los procesos selectivos (opebilbaoekintza.bilbao.eus).',
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/conocenos/oferta-publica-de-empleo','Oferta Pública de Empleo de Bilbao Ekintza.']},
   {t:'Contactar con Bilbao Ekintza',w:'Ver cómo contactar',ver:{url:{est:'comprobada',fecha:'2026-11-23',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Enlace del menú oficial de bilbaoekintza.eus, abierto por el responsable de la web el 23 nov 2026',
