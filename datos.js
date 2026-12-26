@@ -188,7 +188,7 @@ const ORGS=[
   {t:'Empleo público',w:'Ver la información',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:null,base:null},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: '+OFICIAL+' (bilbaoekintza.eus)',
    a:'Desde esa página se entra a la plataforma de los procesos selectivos (opebilbaoekintza.bilbao.eus).',
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/conocenos/oferta-publica-de-empleo','Oferta Pública de Empleo de Bilbao Ekintza.']},
-  {t:'Contactar con Bilbao Ekintza',w:'Ver cómo contactar',ver:{url:{est:'comprobada',fecha:'2026-11-23',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Enlace del menú oficial de bilbaoekintza.eus, abierto por el responsable de la web el 23 nov 2026',
+  {t:'Contactar con Bilbao Ekintza',w:'Ver cómo contactar',ver:{url:{est:'comprobada',fecha:'2026-12-26',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 26 dic 2026. Antes: Enlace del menú oficial de bilbaoekintza.eus, abierto por el responsable de la web el 23 nov 2026',
    d:['bilbaoekintza.eus','https://www.bilbaoekintza.eus/contacto','Contacto y atención ciudadana de Bilbao Ekintza.']}]},
 {n:'Ayuntamiento de Bilbao',s:'Información pública y gestiones municipales',am:'mun',ic:'🏙️',
  nota:'Para pedir información pública se usa la Ley 19/2013. Para otro municipio, usa la web de ese ayuntamiento.',
