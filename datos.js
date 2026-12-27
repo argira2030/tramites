@@ -155,7 +155,7 @@ const ORGS=[
 {n:'Ayuntamiento de Barakaldo',s:'Avisos, quejas y sugerencias',am:'mun',ic:'🏭',
  nota:'Estas fichas son solo para gestiones del Ayuntamiento de Barakaldo. No se extrapolan a otros municipios. Ficha comprobada el 13 nov 2026 con la página oficial abierta.',
  tr:[
-  {id:'volante-barakaldo',t:'Volante de empadronamiento en Barakaldo',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
+  {id:'volante-barakaldo',t:'Volante de empadronamiento en Barakaldo',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 27 dic 2026. Antes: Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
    d:['barakaldo.eus','https://www.barakaldo.eus/portal/es/web/el-ayuntamiento/sac/padron-de-habitantes','Explica cómo pedirlo en las oficinas o en la oficina virtual.']},
 
   {id:'avisos-barakaldo',ik:'m=Barakaldo&c=País Vasco&d=a',t:'Avisos, quejas, sugerencias, consultas y felicitaciones',w:'Ver el trámite',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:'revisado',fecha:'2026-11-13',quien:'responsable de la web',orig:'f'}},v:1,f:'Página oficial abierta y copiada por el responsable de la web el 13 nov 2026 (barakaldo.eus, Oficina Virtual).',
