@@ -138,7 +138,7 @@ const ORGS=[
 {n:'Ayuntamiento de Donostia / San Sebastián',s:'Avisos, quejas y sugerencias',am:'mun',ic:'🌊',
  nota:'Estas fichas son solo para gestiones del Ayuntamiento de Donostia / San Sebastián. No se extrapolan a otros municipios.',
  tr:[
-  {id:'volante-donostia',t:'Volante de empadronamiento en Donostia',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
+  {id:'volante-donostia',t:'Volante de empadronamiento en Donostia',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 27 dic 2026. Antes: Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
    d:['donostia.eus','https://www.donostia.eus/es/padron-asuntos-personales/empadronamiento/volantes-certificados','Explica los tipos de volante y cómo pedirlo: en persona, por teléfono o por internet.']},
 
   {id:'avisos-donostia',ik:'m=Donostia&c=País Vasco&d=a',t:'Buzón de la Ciudadanía (Nire Karpeta)',w:'Ver cómo comunicarlo',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Páginas oficiales abiertas el 13 nov 2026.',
