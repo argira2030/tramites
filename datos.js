@@ -120,7 +120,7 @@ const ORGS=[
 {n:'Ayuntamiento de Vitoria-Gasteiz',s:'Avisos, quejas y sugerencias',am:'mun',ic:'🏛️',
  nota:'Estas fichas son solo para gestiones del Ayuntamiento de Vitoria-Gasteiz. No se extrapolan a otros municipios.',
  tr:[
-  {id:'volante-vitoria',t:'Volante de padrón en Vitoria-Gasteiz',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
+  {id:'volante-vitoria',t:'Volante de padrón en Vitoria-Gasteiz',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Abierta por el responsable de la web el 27 dic 2026. Antes: Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
    d:['sedeelectronica.vitoria-gasteiz.org','https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/obtencion-del-volante-de-padron-2447949','Se puede obtener por internet, por teléfono o en persona.']},
 
   {id:'avisos-vitoria-gasteiz',ik:'m=Vitoria-Gasteiz&c=País Vasco&d=a',t:'Buzón ciudadano: dudas, quejas y sugerencias',w:'Ver cómo comunicarlo',ver:{url:{est:'comprobada',fecha:'2026-11-23',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Página del Buzón ciudadano abierta por el responsable de la web el 23 nov 2026; la página de la sede electrónica, el 13 nov 2026.',
