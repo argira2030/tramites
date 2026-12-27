@@ -7,7 +7,8 @@ const casos=[
 ['sufro bullying','900202010'],['socorro','112'],['mi padre no respira','112'],['necesito una ambulancia','112'],['hay un incendio','112'],
 ['me he quedado en paro',null,'sepe-prestacion'],['me han despedido',null,'sepe-prestacion'],['busco trabajo',null,'lanbide-empleo'],
 ['quiero hacer un curso',null,'lanbide-cursos'],['no llego a fin de mes',null,'lanbide-rgi'],['emergencia social',null,'lanbide-rgi'],
-['me quiero jubilar',null,'segsocial-cita'],['cuidar de mi madre',null,'dependencia'],['silla de ruedas',null,'discapacidad-bizkaia'],
+['me quiero jubilar',null,'jubilacion'],['pension de viudedad',null,'segsocial-cita'],['cita con el medico',null,'osakidetza-cita'],
+['declaracion de la renta',null,'hacienda-bizkaia'],['hacienda gipuzkoa',null,'hacienda-gipuzkoa'],['renta de garantia',null,'lanbide-rgi'],['cuidar de mi madre',null,'dependencia'],['silla de ruedas',null,'discapacidad-bizkaia'],
 ['tengo tres hijos',null,'familia-numerosa-bizkaia'],['beca para estudiar',null,'becas-no-universitarias-euskadi'],
 ['busco piso de alquiler',null,'etxebide-apuntarme'],['renovar el dni',null,'dni-cita'],['permiso de residencia',null,'extranjeria-bizkaia'],
 ['me he mudado',null,'volante-bilbao'],['farola fundida',null,'avisar-problema-bilbao'],['quiero cortarme el pelo',null],['me muero de ganas',null]];
