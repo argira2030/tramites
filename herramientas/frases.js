@@ -2,6 +2,7 @@
 require('../buscador.js');
 const U={suicidio:'024',violencia:'112,016',menor:'900202010',urgencia:'112'};
 const casos=[
+['familia numerosa en alava',null,'familia-numerosa-alava'],['empadronarme',null,'volante-donostia'],
 ['dependencia en alava',null,'dependencia-alava'],['mi madre no puede valerse',null,'dependencia-gipuzkoa'],['certificado de discapacidad',null,'discapacidad-alava'],
 ['quiero suicidarme','024'],['no quiero vivir','024'],['quiero quitarme la vida','024'],
 ['me pegan en casa','112,016'],['mi pareja me maltrata','112,016'],['mi marido me amenaza','112,016'],['tengo miedo de mi ex','112,016'],

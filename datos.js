@@ -120,6 +120,9 @@ const ORGS=[
 {n:'Ayuntamiento de Vitoria-Gasteiz',s:'Avisos, quejas y sugerencias',am:'mun',ic:'🏛️',
  nota:'Estas fichas son solo para gestiones del Ayuntamiento de Vitoria-Gasteiz. No se extrapolan a otros municipios.',
  tr:[
+  {id:'volante-vitoria',t:'Volante de padrón en Vitoria-Gasteiz',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
+   d:['sedeelectronica.vitoria-gasteiz.org','https://sedeelectronica.vitoria-gasteiz.org/portal/es/w/obtencion-del-volante-de-padron-2447949','Se puede obtener por internet, por teléfono o en persona.']},
+
   {id:'avisos-vitoria-gasteiz',ik:'m=Vitoria-Gasteiz&c=País Vasco&d=a',t:'Buzón ciudadano: dudas, quejas y sugerencias',w:'Ver cómo comunicarlo',ver:{url:{est:'comprobada',fecha:'2026-11-23',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Página del Buzón ciudadano abierta por el responsable de la web el 23 nov 2026; la página de la sede electrónica, el 13 nov 2026.',
    d:['vitoria-gasteiz.org','https://sedeelectronica.vitoria-gasteiz.org/portal/es/dudas-quejas-sugerencias','Buzón ciudadano del Ayuntamiento de Vitoria-Gasteiz.'],
    links:[['Abrir el Buzón ciudadano','https://www.vitoria-gasteiz.org/wb021/was/buzonAction.do?idioma=es&accion=presentacion&idBuzon=1']],
@@ -135,6 +138,9 @@ const ORGS=[
 {n:'Ayuntamiento de Donostia / San Sebastián',s:'Avisos, quejas y sugerencias',am:'mun',ic:'🌊',
  nota:'Estas fichas son solo para gestiones del Ayuntamiento de Donostia / San Sebastián. No se extrapolan a otros municipios.',
  tr:[
+  {id:'volante-donostia',t:'Volante de empadronamiento en Donostia',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
+   d:['donostia.eus','https://www.donostia.eus/es/padron-asuntos-personales/empadronamiento/volantes-certificados','Explica los tipos de volante y cómo pedirlo: en persona, por teléfono o por internet.']},
+
   {id:'avisos-donostia',ik:'m=Donostia&c=País Vasco&d=a',t:'Buzón de la Ciudadanía (Nire Karpeta)',w:'Ver cómo comunicarlo',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Páginas oficiales abiertas el 13 nov 2026.',
    d:['donostia.eus','https://www.donostia.eus/es/web/nirekarpeta/herritarren-postontziaren-zerbitzua','Buzón de la Ciudadanía del Ayuntamiento de Donostia / San Sebastián.'],
    links:[['Abrir el formulario de comunicación','https://www.donostia.eus/es/web/nirekarpeta/nueva-sugerencia']],
@@ -149,6 +155,9 @@ const ORGS=[
 {n:'Ayuntamiento de Barakaldo',s:'Avisos, quejas y sugerencias',am:'mun',ic:'🏭',
  nota:'Estas fichas son solo para gestiones del Ayuntamiento de Barakaldo. No se extrapolan a otros municipios. Ficha comprobada el 13 nov 2026 con la página oficial abierta.',
  tr:[
+  {id:'volante-barakaldo',t:'Volante de empadronamiento en Barakaldo',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
+   d:['barakaldo.eus','https://www.barakaldo.eus/portal/es/web/el-ayuntamiento/sac/padron-de-habitantes','Explica cómo pedirlo en las oficinas o en la oficina virtual.']},
+
   {id:'avisos-barakaldo',ik:'m=Barakaldo&c=País Vasco&d=a',t:'Avisos, quejas, sugerencias, consultas y felicitaciones',w:'Ver el trámite',ver:{url:{est:'comprobada',fecha:'2026-11-13',quien:'responsable de la web',orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:'revisado',fecha:'2026-11-13',quien:'responsable de la web',orig:'f'}},v:1,f:'Página oficial abierta y copiada por el responsable de la web el 13 nov 2026 (barakaldo.eus, Oficina Virtual).',
    d:['barakaldo.eus','https://www.barakaldo.eus/OficinaVirtualBarakaldo/tramites/acceso.do?id=11','Avisos, quejas, sugerencias, consultas y felicitaciones, del Ayuntamiento de Barakaldo.'],
    fc:{sirve:['Comunicar al Ayuntamiento avisos, sugerencias, consultas, quejas y felicitaciones. Se registran en el Libro de Atención Ciudadana y te dan un número de registro para seguir la respuesta.','Página oficial del trámite, abierta y copiada el 13 nov 2026.'],
@@ -284,6 +293,9 @@ const ORGS=[
    d:['euskadi.eus','https://www.euskadi.eus/cita-previa-preguntas-frecuentes/web01-ejeduki/es/','Explica cómo pedir o anular cita en tu centro de salud por web, app o contactando con el centro. En una urgencia grave, llama al 112.']}]},
 {n:'Diputación Foral de Gipuzkoa',s:'Hacienda, dependencia y discapacidad en Gipuzkoa',am:'ccaa',ic:'🏛️',
  tr:[
+  {id:'familia-numerosa-gipuzkoa',t:'Familia numerosa en Gipuzkoa: pedir el título',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
+   d:['egoitza.gipuzkoa.eus','https://egoitza.gipuzkoa.eus/WAS/CORP/LIAIzapideakWEB/api/v1/tramitePDF/es/1510','Ficha oficial en PDF de la Diputación: quién puede pedirlo, documentos y dónde presentarlos.']},
+
   {id:'dependencia-gipuzkoa',t:'Dependencia en Gipuzkoa: pedir la valoración',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
    d:['egoitza.gipuzkoa.eus','https://egoitza.gipuzkoa.eus/es/listado-tramites/-/tramiteak/xehetasuna/6/843','La solicitud se hace con cita en los Servicios Sociales del ayuntamiento donde estés empadronado.']},
   {id:'discapacidad-gipuzkoa',t:'Discapacidad en Gipuzkoa: pedir la valoración',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
@@ -292,6 +304,9 @@ const ORGS=[
    d:['gipuzkoa.eus','https://www.gipuzkoa.eus/es/web/ogasuna/oficinas-departamento/cita-previa','Cita para que te atiendan en Hacienda de Gipuzkoa. Para saber plazos, teléfonos y si hace falta cita, mira la web oficial: cambian cada año.']}]},
 {n:'Diputación Foral de Álava',s:'Hacienda, dependencia y discapacidad en Álava',am:'ccaa',ic:'🏛️',
  tr:[
+  {id:'familia-numerosa-alava',t:'Familia numerosa en Álava: pedir el título',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
+   d:['euskadi.eus','https://www.euskadi.eus/familia-numerosa/web01-a2famil/es/','En Álava el título lo expide el Instituto Foral de Bienestar Social. Página del Gobierno Vasco sobre el título.']},
+
   {id:'dependencia-alava',t:'Dependencia en Álava: pedir la valoración',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',
    d:['egoitza.araba.eus','https://egoitza.araba.eus/es/-/tr-servicio-de-la-valoracion-de-la-dependencia','La valora el Instituto Foral de Bienestar Social. La página indica los formularios, el informe de salud y dónde presentarlos.']},
   {id:'discapacidad-alava',t:'Discapacidad en Álava: pedir la valoración',w:'Ver cómo se pide',ver:{url:{est:'comprobada',fecha:'2026-12-27',quien:null,orig:'f'},fuente:{oficial:'si',base:'f'},cont:{est:null,fecha:null,quien:null,orig:null}},v:1,f:'Fuente oficial localizada el 27 dic 2026 mediante búsqueda. Pendiente de abrir y revisar por el responsable de la web.',

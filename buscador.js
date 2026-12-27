@@ -12,12 +12,12 @@ const R=[
 ['hacienda',/\b(hacienda|ogasuna|irpf|impuestos?|declaracion de (la )?renta|(hacer|presentar) la renta)\b/,['hacienda-bizkaia','hacienda-gipuzkoa','hacienda-alava']],
 ['dependencia',/\b(dependen\w*|cuidador\w*|cuidar (de|a)|alzheimer|demencia|no (puede|puedo) valerse|no (puede|puedo) valerme)\b/,['dependencia-bizkaia','dependencia-gipuzkoa','dependencia-alava','dependencia']],
 ['discapacidad',/\b(discapaci\w*|minusval\w*|invalidez|silla de ruedas)\b/,['discapacidad-bizkaia','discapacidad-gipuzkoa','discapacidad-alava']],
-['familia numerosa',/\b(familia numerosa|(tres|3) hijos)\b/,['familia-numerosa-bizkaia']],
+['familia numerosa',/\b(familia numerosa|(tres|3) hijos)\b/,['familia-numerosa-bizkaia','familia-numerosa-gipuzkoa','familia-numerosa-alava']],
 ['beca',/\b(becas?|ayuda (para|de) estudi\w*)\b/,['becas-no-universitarias-euskadi']],
 ['vivienda',/\b(vivienda|pisos?|casa|donde vivir|hipoteca|alquil\w*|etxebide|desahuci\w*)\b/,['etxebide-apuntarme','etxebide-derecho','etxebide-solicitud']],
 ['dni',/\b(dni|pasaporte|carnet de identidad|carne de identidad|documento de identidad)\b/,['dni-cita','dni-electronico']],
 ['extranjeria',/\b(extranjer\w*|nie|tie|arraigo|nacionalidad|asilo|permiso de (residencia|trabajo)|sin papeles|regulariz\w*)\b/,['extranjeria-bizkaia','extranjeria-alava','extranjeria-gipuzkoa','extranjeria-estado']],
-['padron',/\b(empadron\w*|padron|certificado de residencia|me (he )?mudado|cambio de domicilio)\b/,['volante-bilbao','volante-getxo']],
+['padron',/\b(empadron\w*|padron|certificado de residencia|me (he )?mudado|cambio de domicilio)\b/,['volante-bilbao','volante-getxo','volante-vitoria','volante-donostia','volante-barakaldo']],
 ['aviso',/\b(farolas?|bach\w*|socavon\w*|alcantarill\w*|sumidero|arqueta|aceras?|baldosas?|bordillo|asfalto|calzada|semaforos?|senal de trafico|banco roto|papeleras?|contenedor\w*|columpios?|barandilla|fuga de agua|arbol caido|ramas? caidas?|grafitis?|pintadas|ratas|suciedad|sucio|sucia|ruidos?|alumbrado|averia|basura|queja\w*|quejar\w*|sugerencia\w*|denunciar un problema)\b/,['avisar-problema-bilbao','avisos-barakaldo','avisos-getxo','avisos-basauri','avisos-leioa','avisos-sestao']],
 ['seguridad social',/\b(seguridad social|vida laboral)\b/,['segsocial-cita']]
 ];
