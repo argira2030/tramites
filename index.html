@@ -1619,4 +1619,11 @@ v.style.cssText='display:block;text-align:center;padding:.9rem;margin:.6rem 0;bo
 v.onclick=function(e){if(/\/ideakey\//.test(document.referrer)||document.referrer==='https://argira.eus/'){if(history.length>1){e.preventDefault();history.back()}}};
 a.after(v)},300)});
 </script>
+<script>
+/* buscar-talkback: al pulsar Buscar, ir al primer resultado; al abrirlo, a su web oficial */
+(function(){var q=document.getElementById('q'),g=document.getElementById('nec-g');
+q.addEventListener('keydown',function(e){if(e.key!=='Enter'||!q.value.trim())return;e.preventDefault();
+setTimeout(function(){var t=g.querySelector('button,a');if(t&&t.getClientRects().length)t.focus()},600)});
+g.addEventListener('click',function(){setTimeout(function(){var a=document.querySelector('details.hi[open] a[href^="http"]');if(a&&a.getClientRects().length){a.focus({preventScroll:true});a.scrollIntoView({block:'center'})}},700)})})();
+</script>
 </body></html>
