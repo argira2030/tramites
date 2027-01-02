@@ -1605,4 +1605,9 @@ function ver(){var b=document.getElementById('bar'),o=!(b&&getComputedStyle(b).d
 if(n.hidden===o){n.hidden=!o;h.classList.toggle('con-volver',o)}}
 ver();setInterval(ver,500)})();
 </script>
+<script>
+/* foco-talkback: si se llega a una ficha, ir a su primer enlace (web oficial) */
+addEventListener('load',function(){var id=location.hash.slice(1);if(!id)return;setTimeout(function(){var d=document.getElementById(id);
+if(!d||d.tagName!=='DETAILS'||document.querySelector('dialog[open]'))return;var a=d.querySelector('a[href^="http"]');if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'center'})}},1500)});
+</script>
 </body></html>
