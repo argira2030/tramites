@@ -1610,4 +1610,13 @@ ver();setInterval(ver,500)})();
 addEventListener('load',function(){var id=location.hash.slice(1);if(!id)return;setTimeout(function(){var d=document.getElementById(id);
 if(!d||d.tagName!=='DETAILS'||document.querySelector('dialog[open]'))return;var a=d.querySelector('a[href^="http"]');if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'center'})}},1500)});
 </script>
+<script>
+/* volver-talkback: «Volver» justo después de «Ir a la web oficial» al llegar desde Ayuda Argira */
+addEventListener('load',function(){var id=location.hash.slice(1);if(!id||new URLSearchParams(location.search).get('from')!=='ideakey')return;
+setTimeout(function(){var d=document.getElementById(id),a=d&&d.tagName==='DETAILS'&&d.querySelector('a[href^="http"]');if(!a)return;
+var v=document.createElement('a');v.href='https://argira.eus/ideakey/';v.textContent='\u2190 Volver a Ayuda Argira';
+v.style.cssText='display:block;text-align:center;padding:.9rem;margin:.6rem 0;border:2px solid currentColor;border-radius:2rem;font-weight:700';
+v.onclick=function(e){if(/\/ideakey\//.test(document.referrer)||document.referrer==='https://argira.eus/'){if(history.length>1){e.preventDefault();history.back()}}};
+a.after(v)},300)});
+</script>
 </body></html>
